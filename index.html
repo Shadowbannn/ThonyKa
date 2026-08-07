@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title> Lov U❤️</title>
+<title>Lov U❤️</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
@@ -288,30 +288,67 @@ nav a:hover {
     color: var(--color-accent);
 }
 
+.music-controls{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:20px;
+}
+
+.music-controls button{
+    padding:10px 20px;
+    font-size:16px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#d8b15d;
+    color:#111;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.music-controls button:hover{
+    transform:scale(1.05);
+    background:#c79d3e;
+}
+
+.video-responsive{
+    width:100%;
+    max-width:640px;
+    height:auto;
+    display:block;
+    margin:0 auto;
+    border-radius:12px;
+}
+
 </style>
 </head>
 
 <nav>
-
-    <a href="Index.php"> 
         <p class="font"><span>I</span>nicio</p>
     </a>
     
     <ul>
-        <li><a href="../carpeta2/libros/verlibro.php"><b>Historia</b></a></li>
-        <li><a href="../socios/versocio.php"><b>Recuerdos</b></a></li>
-        <li><a href="../prestamos/verprestamo.php"><b>Letter</b></a></li>
+        <li><a href="#historia"><b>Historia</b></a></li>
+        <li><a href="#recuerdos"><b>Recuerdos</b></a></li>
+        <li><a href="#letter"><b>Letter</b></a></li>
     </ul>
 
 </nav>
 
-
 <body>
 
-<!-- Música -->
 <audio id="music" loop>
-    <source src="cancion.mp3" type="audio/mpeg">
+    <source src="img/vienen-bajando.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
 </audio>
+
+<div class="music-controls">
+    <button id="playBtn">▶ Reproducir</button>
+    <button id="pauseBtn">⏸ Pausar</button>
+</div>
+
+
 
 <div class="hero">
 <img src="img/tk.png" alt="Te Amo" class="titulo-img">
@@ -351,7 +388,7 @@ nav a:hover {
 
 </section>
 
-<section>
+ <section id="historia">
 
 <h2>Nuestra Historia</h2>
 
@@ -367,9 +404,10 @@ nav a:hover {
 <div class="event right">
 <div class="content">
 <h3>Primera ida al cine</h3>
-<video width="640" height="360" controls autoplay muted loop>
-        <!-- Fuentes en distintos formatos -->
-        <source src="img/video1.MP4" type="video/mp4">
+<video class="video-responsive" controls autoplay muted loop>
+    <source src="img/video1.MP4" type="video/mp4">
+    Tu navegador no soporta videos.
+</video>
 </div>
 </div>
 
@@ -391,7 +429,7 @@ nav a:hover {
 
 </section>
 
-<section>
+ <section id="recuerdos">
 
 <h2>Recuerditos</h2>
 
@@ -411,7 +449,7 @@ nav a:hover {
 
 </section>
 
-<section>
+ <section id="letter">
 
 <h2>Lov U</h2>
 
@@ -519,6 +557,18 @@ function showLove(){
 }
 
 </script>
+<script>
+const music = document.getElementById("music");
+
+document.getElementById("playBtn").addEventListener("click", () => {
+    music.play();
+});
+
+document.getElementById("pauseBtn").addEventListener("click", () => {
+    music.pause();
+});
+</script>
+
 
 </body>
 </html>
