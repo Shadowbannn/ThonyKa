@@ -145,15 +145,11 @@ h2{
     position:relative;
     max-width:900px;
     margin:auto;
-}
-
-.timeline img{
-    width: 110%;
-    height:200px;
-    object-fit:cover;
-    border-radius:20px;
-    margin:10px 0;
-    display:block;
+    img{
+        width:100%;
+        border-radius:20px;
+        margin:10px 0;
+    }
 }
 
 .timeline::after{
@@ -319,8 +315,7 @@ nav a:hover {
 .video-responsive{
     width:100%;
     max-width:640px;
-    height:320px;
-    object-fit:cover;
+    height:auto;
     display:block;
     margin:0 auto;
     border-radius:12px;
@@ -419,7 +414,7 @@ nav a:hover {
 <div class="event left">
 <div class="content">
 <h3>Primer aniversario</h3>
-<img src="img/cine2.png" alt="Fuimos a ver spider man">
+<img src="img/cine2.png" style="width: 50%; height: auto;" alt="Fuimos a ver spider man">
 </div>
 </div>
 
