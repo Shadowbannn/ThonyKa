@@ -237,8 +237,8 @@ font-size:4rem;
 }
 
 .titulo-img{
-    width: 100%;
-    max-width: 700px;
+    width: 300px;
+    max-width: 300px;
 
 }
 
@@ -337,7 +337,6 @@ nav a:hover {
 </nav>
 
 <body>
-<br>
 <audio id="music" loop>
     <source src="img/Vienen-Bajando.mp3" type="audio/mpeg">
     Tu navegador no soporta el elemento de audio.
@@ -361,17 +360,15 @@ nav a:hover {
     <button id="pauseBtn2">⏸ Pausar</button>
 </div>
 
-
-
 <div class="hero">
-<img src="img/tk.png" alt="Te Amo" class="titulo-img">
+<img src="img/jester.gif" alt="Te Amo" class="titulo-img">
 <br>
-    <button class="btn" onclick="startExperience()">
+    <a href="#contador" class="btn">
         ¿Cuántos días hace que me aguantas?
-    </button>
+    </a>
 </div>
 
-<section>
+<section id="contador">
 
 <h2>Bastante tiempo</h2>
 
@@ -496,6 +493,16 @@ Mi amor por vos se ve tan grande, tan grande como dos galaxias
 
 </section>
 
+<section id="rana">
+    <video class="video-responsive" controls autoplay loop>
+    <source src="img/frog.MP4" type="video/mp4">
+    Tu navegador no soporta videos.
+</video>
+<p>Gracias por ver ❤️</p>
+
+</section>
+
+
 <section class="surprise">
 
 <h2>🎁Sorpresa</h2>
@@ -512,15 +519,6 @@ Abrir sorpresa ❤️
 
 <script>
 
-// Música
-
-function startExperience(){
-    document.getElementById('music').play();
-    window.scrollTo({
-        top: window.innerHeight,
-        behavior:'smooth'
-    });
-}
 
 // Contador
 
