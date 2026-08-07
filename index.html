@@ -337,15 +337,28 @@ nav a:hover {
 </nav>
 
 <body>
-
+<br>
 <audio id="music" loop>
-    <source src="img/vienen-bajando.mp3" type="audio/mpeg">
+    <source src="img/Vienen-Bajando.mp3" type="audio/mpeg">
     Tu navegador no soporta el elemento de audio.
 </audio>
 
 <div class="music-controls">
-    <button id="playBtn">▶ Reproducir</button>
+    <button id="playBtn">▶ Vienen Bajando</button>
     <button id="pauseBtn">⏸ Pausar</button>
+</div>
+
+<audio id="music2" loop>
+    <source src="img/Amor-en-el-Cine.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+</audio>
+<br>
+
+
+
+<div class="music-controls">
+    <button id="playBtn2">▶ Amor en el Cine</button>
+    <button id="pauseBtn2">⏸ Pausar</button>
 </div>
 
 
@@ -570,6 +583,17 @@ document.getElementById("playBtn").addEventListener("click", () => {
 
 document.getElementById("pauseBtn").addEventListener("click", () => {
     music.pause();
+});
+</script>
+<script>
+const music2 = document.getElementById("music2");
+
+document.getElementById("playBtn2").addEventListener("click", () => {
+    music2.play();
+});
+
+document.getElementById("pauseBtn2").addEventListener("click", () => {
+    music2.pause();
 });
 </script>
 
